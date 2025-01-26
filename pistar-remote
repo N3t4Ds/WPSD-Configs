@@ -40,3 +40,10 @@ svckill=65531
 svcrestart=65532
 reboot=65533
 #shutdown=65534
+
+[m17]
+# M17 destination fields
+svckill=SVCKILL
+svcrestart=SVCRSTRT
+reboot=REBOOTPI
+#shutdown=SHUTDOWN
