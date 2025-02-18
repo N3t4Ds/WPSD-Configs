@@ -1,0 +1,13 @@
+[SSH Reverse Tunnel Parameters]
+Enabled=0
+SSH server address=my.server.com
+SSH server port=22
+SSH auth username=ssh_tun
+Private key file=/etc/ssh/ssh_host_rsa_key
+
+[HTTP and SSH access via the tunnel]
+SSH management source port=40022
+SSH management destination port=22
+HTTP management source port=40080
+HTTP management destination port=80
+
